@@ -57,6 +57,12 @@ dependencies:
   # Simple key-value storage
   shared_preferences: ^2.2.3
 
+  # Generative AI (Gemini)
+  google_generative_ai: ^0.4.6
+
+  # Network connectivity detection
+  connectivity_plus: ^6.0.5
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
